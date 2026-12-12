@@ -1,0 +1,71 @@
+{
+  "lighting_system": {
+    "mode": "automatic_cinematic_lighting",
+    "automatic_light_generation": true,
+    "story_guided_lighting": true,
+    "environment_guided_lighting": true,
+    "character_guided_lighting": true,
+    "predefined_lighting_required": false
+  },
+  "lighting_types": {
+    "sunlight": true,
+    "moonlight": true,
+    "skylight": true,
+    "area_lights": true,
+    "point_lights": true,
+    "spot_lights": true,
+    "ambient_lighting": true,
+    "practical_lighting": true
+  },
+  "cinematic_lighting": {
+    "three_point_lighting": true,
+    "key_light": true,
+    "fill_light": true,
+    "rim_light": true,
+    "backlight": true,
+    "bounce_light": true,
+    "soft_shadows": true,
+    "volumetric_lighting": true,
+    "light_falloff": true
+  },
+  "visual_style": {
+    "painted_3d_lighting": true,
+    "dimensional_shading": true,
+    "painted_highlights": true,
+    "painted_shadow_appearance": true,
+    "natural_color_gradients": true,
+    "maintain_character_material_appearance": true,
+    "avoid_flat_lighting": true,
+    "avoid_overexposure": true
+  },
+  "environment_adaptation": {
+    "automatic_time_of_day": true,
+    "day_lighting": true,
+    "night_lighting": true,
+    "sunset_lighting": true,
+    "sunrise_lighting": true,
+    "indoor_lighting": true,
+    "outdoor_lighting": true,
+    "weather_based_lighting": true
+  },
+  "atmosphere": {
+    "volumetric_fog": true,
+    "light_rays": true,
+    "atmospheric_depth": true,
+    "environmental_light_scattering": true,
+    "cinematic_haze": true
+  },
+  "shadow_system": {
+    "cast_shadows": true,
+    "contact_shadows": true,
+    "soft_shadow_control": true,
+    "shadow_quality": "high",
+    "prevent_unwanted_shadow_artifacts": true
+  },
+  "automation": {
+    "analyze_scene_composition": true,
+    "analyze_character_positions": true,
+    "adjust_lighting_per_shot": true,
+    "preserve_scene_light_continuity": true
+  }
+}

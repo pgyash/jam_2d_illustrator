@@ -1,0 +1,99 @@
+{
+  "project_sequence": {
+    "name": "Painted 3D Studio Production Pipeline",
+    "version": "1.0.0",
+    "execution_mode": "sequential",
+    "steps": [
+      {
+        "step": 1,
+        "id": "project_initialization",
+        "description": "Initialize the project and load configuration files"
+      },
+      {
+        "step": 2,
+        "id": "reference_analysis",
+        "description": "Analyze character references, textures, and video structure references"
+      },
+      {
+        "step": 3,
+        "id": "character_generation",
+        "description": "Generate 3D characters using approved reference images and available generation tools"
+      },
+      {
+        "step": 4,
+        "id": "character_identity_storage",
+        "description": "Save generated character models and identity information for future reuse"
+      },
+      {
+        "step": 5,
+        "id": "material_creation",
+        "description": "Create and configure hand-painted materials and textures"
+      },
+      {
+        "step": 6,
+        "id": "environment_generation",
+        "description": "Create environments, landscapes, buildings, and props"
+      },
+      {
+        "step": 7,
+        "id": "scene_creation",
+        "description": "Create story scenes and organize scene elements"
+      },
+      {
+        "step": 8,
+        "id": "shot_creation",
+        "description": "Divide scenes into cinematic shots"
+      },
+      {
+        "step": 9,
+        "id": "character_animation",
+        "description": "Create character movement, facial expressions, and actions"
+      },
+      {
+        "step": 10,
+        "id": "camera_animation",
+        "description": "Configure camera angles, framing, and camera movement"
+      },
+      {
+        "step": 11,
+        "id": "lighting_setup",
+        "description": "Configure scene lighting, shadows, and atmosphere"
+      },
+      {
+        "step": 12,
+        "id": "audio_creation",
+        "description": "Prepare dialogue, music, and audio tracks"
+      },
+      {
+        "step": 13,
+        "id": "sound_effects",
+        "description": "Add synchronized sound effects"
+      },
+      {
+        "step": 14,
+        "id": "visual_effects",
+        "description": "Create and apply visual effects"
+      },
+      {
+        "step": 15,
+        "id": "quality_validation",
+        "description": "Validate scenes, assets, animation, and project settings"
+      },
+      {
+        "step": 16,
+        "id": "rendering",
+        "description": "Render the completed scenes and shots"
+      },
+      {
+        "step": 17,
+        "id": "video_assembly",
+        "description": "Assemble rendered shots and synchronize audio"
+      },
+      {
+        "step": 18,
+        "id": "final_export",
+        "description": "Export the final video using the configured output settings"
+      }
+    ]
+  }
+}

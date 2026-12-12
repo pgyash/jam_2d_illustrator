@@ -1,0 +1,70 @@
+{
+  "vfx_system": {
+    "mode": "automatic_visual_effect_generation",
+    "automatic_vfx_creation": true,
+    "story_guided_vfx": true,
+    "action_guided_vfx": true,
+    "environment_guided_vfx": true,
+    "predefined_effects_required": false
+  },
+  "particle_effects": {
+    "dust": true,
+    "sparks": true,
+    "leaves": true,
+    "rain_particles": true,
+    "snow_particles": true,
+    "floating_particles": true,
+    "debris": true
+  },
+  "natural_effects": {
+    "fire": true,
+    "smoke": true,
+    "fog": true,
+    "mist": true,
+    "rain": true,
+    "snow": true,
+    "wind": true,
+    "water_splashes": true,
+    "cloud_movement": true
+  },
+  "cinematic_effects": {
+    "motion_blur": true,
+    "depth_of_field": true,
+    "light_rays": true,
+    "lens_effects": true,
+    "atmospheric_haze": true,
+    "screen_shake": true,
+    "impact_effects": true,
+    "transition_effects": true
+  },
+  "stylized_effects": {
+    "painted_particle_appearance": true,
+    "painted_smoke_appearance": true,
+    "painted_fire_appearance": true,
+    "dimensional_effects": true,
+    "painted_color_gradients": true,
+    "maintain_visual_style": true,
+    "avoid_unwanted_photorealism": true
+  },
+  "animation": {
+    "automatic_effect_timing": true,
+    "automatic_effect_placement": true,
+    "support_effect_animation": true,
+    "support_effect_physics": true,
+    "support_effect_collisions": true,
+    "synchronize_with_actions": true,
+    "synchronize_with_camera": true
+  },
+  "optimization": {
+    "adjust_particle_count": true,
+    "adjust_effect_quality": true,
+    "optimize_simulations": true,
+    "support_effect_caching": true
+  },
+  "storage": {
+    "vfx_directory": "assets/vfx/",
+    "cache_directory": "cache/vfx/",
+    "save_effect_settings": true,
+    "save_effect_metadata": true
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "render_system": {
+    "mode": "automatic_render_management",
+    "automatic_rendering": true,
+    "automatic_render_validation": true,
+    "support_preview_render": true,
+    "support_final_render": true,
+    "support_batch_rendering": true
+  },
+  "render_engine": {
+    "engine": "BLENDER_EEVEE_NEXT",
+    "allow_cycles": true,
+    "automatic_engine_selection": false
+  },
+  "resolution": {
+    "width": 1920,
+    "height": 1080,
+    "percentage": 100,
+    "aspect_ratio": "16:9",
+    "fps": 24
+  },
+  "quality": {
+    "render_quality": "high",
+    "anti_aliasing": true,
+    "ambient_occlusion": true,
+    "motion_blur": true,
+    "depth_of_field": true,
+    "shadow_quality": "high",
+    "texture_quality": "high"
+  },
+  "color_management": {
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "exposure": 0.0,
+    "gamma": 1.0
+  },
+  "output": {
+    "frame_format": "PNG",
+    "color_mode": "RGBA",
+    "color_depth": "8",
+    "render_directory": "output/frames/",
+    "temporary_directory": "output/temp/"
+  },
+  "render_optimization": {
+    "use_render_cache": true,
+    "support_resume_rendering": true,
+    "support_frame_range_rendering": true,
+    "support_parallel_processing": true,
+    "automatic_memory_management": true,
+    "avoid_duplicate_frame_rendering": true
+  },
+  "validation": {
+    "check_missing_assets": true,
+    "check_missing_textures": true,
+    "check_camera": true,
+    "check_lighting": true,
+    "check_scene_visibility": true,
+    "check_frame_range": true,
+    "check_output_directory": true
+  },
+  "error_handling": {
+    "log_render_errors": true,
+    "support_render_recovery": true,
+    "preserve_completed_frames": true,
+    "report_failed_frames": true
+  }
+}

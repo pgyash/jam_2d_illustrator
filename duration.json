@@ -1,0 +1,60 @@
+{
+  "duration_system": {
+    "mode": "automatic_duration_management",
+    "automatic_video_duration": true,
+    "automatic_scene_duration": true,
+    "automatic_shot_duration": true,
+    "automatic_animation_timing": true,
+    "story_based_timing": true
+  },
+  "video_duration": {
+    "duration_selection": "user_instruction_or_story_based",
+    "minimum_duration_seconds": 10,
+    "maximum_duration_seconds": null,
+    "allow_custom_duration": true,
+    "respect_user_requested_duration": true,
+    "avoid_unnecessary_padding": true
+  },
+  "scene_timing": {
+    "calculate_scene_duration": true,
+    "duration_based_on_story": true,
+    "duration_based_on_actions": true,
+    "duration_based_on_dialogue": true,
+    "allow_manual_adjustment": true,
+    "preserve_story_pacing": true
+  },
+  "shot_timing": {
+    "calculate_shot_duration": true,
+    "action_based_timing": true,
+    "dialogue_based_timing": true,
+    "emotional_pause_support": true,
+    "transition_duration_control": true,
+    "avoid_unnecessary_cuts": true
+  },
+  "animation_timing": {
+    "synchronize_animation_with_scene": true,
+    "synchronize_animation_with_dialogue": true,
+    "support_animation_transitions": true,
+    "support_slow_motion": true,
+    "support_time_remapping": true,
+    "prevent_animation_truncation": true
+  },
+  "audio_timing": {
+    "synchronize_dialogue": true,
+    "synchronize_music": true,
+    "synchronize_sfx": true,
+    "support_audio_fades": true,
+    "prevent_audio_truncation": true
+  },
+  "continuity": {
+    "prevent_unintended_timing_gaps": true,
+    "maintain_scene_order": true,
+    "maintain_shot_order": true,
+    "validate_total_video_duration": true
+  },
+  "frame_settings": {
+    "fps": 24,
+    "use_frame_based_timing": true,
+    "calculate_frames_automatically": true
+  }
+}

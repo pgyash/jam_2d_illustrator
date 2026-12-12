@@ -1,0 +1,69 @@
+{
+  "camera_system": {
+    "mode": "automatic_cinematic_camera",
+    "automatic_camera_creation": true,
+    "automatic_camera_placement": true,
+    "automatic_camera_animation": true,
+    "story_guided_camera": true,
+    "shot_guided_camera": true,
+    "predefined_camera_positions_required": false
+  },
+  "camera_types": {
+    "perspective_camera": true,
+    "orthographic_camera": false,
+    "cinematic_camera": true
+  },
+  "camera_movement": {
+    "static": true,
+    "pan": true,
+    "tilt": true,
+    "dolly": true,
+    "tracking": true,
+    "orbit": true,
+    "crane": true,
+    "zoom": true,
+    "follow_camera": true,
+    "handheld_style": true
+  },
+  "composition": {
+    "automatic_subject_framing": true,
+    "rule_of_thirds": true,
+    "cinematic_depth": true,
+    "foreground_composition": true,
+    "background_composition": true,
+    "headroom_control": true,
+    "eye_line_control": true,
+    "character_visibility": true,
+    "support_depth_of_field": true
+  },
+  "lens_settings": {
+    "automatic_focal_length": true,
+    "support_custom_focal_length": true,
+    "depth_of_field": true,
+    "focus_tracking": true,
+    "focus_distance_control": true,
+    "aperture_control": true
+  },
+  "camera_animation": {
+    "automatic_keyframes": true,
+    "smooth_camera_transitions": true,
+    "adjustable_camera_speed": true,
+    "adjustable_camera_easing": true,
+    "support_multiple_cameras": true,
+    "support_camera_switching": true
+  },
+  "continuity": {
+    "maintain_screen_direction": true,
+    "maintain_character_screen_position": true,
+    "avoid_unnecessary_camera_shake": true,
+    "avoid_camera_axis_errors": true,
+    "maintain_action_visibility": true
+  },
+  "output": {
+    "resolution_x": 1920,
+    "resolution_y": 1080,
+    "aspect_ratio": "16:9",
+    "save_camera_animation": true,
+    "save_camera_metadata": true
+  }
+}

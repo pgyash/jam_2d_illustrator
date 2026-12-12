@@ -1,0 +1,73 @@
+{
+  "sfx_system": {
+    "mode": "automatic_sound_effect_generation",
+    "automatic_sfx_selection": true,
+    "automatic_sfx_assignment": true,
+    "action_guided_sfx": true,
+    "environment_guided_sfx": true,
+    "support_external_sfx": true,
+    "support_generated_sfx": true
+  },
+  "character_sounds": {
+    "footsteps": true,
+    "running_steps": true,
+    "jumping": true,
+    "landing": true,
+    "clothing_movement": true,
+    "body_impacts": true,
+    "hand_movements": true,
+    "object_interactions": true
+  },
+  "environment_sounds": {
+    "wind": true,
+    "rain": true,
+    "thunder": true,
+    "water": true,
+    "birds": true,
+    "insects": true,
+    "forest_ambience": true,
+    "city_ambience": true,
+    "indoor_ambience": true
+  },
+  "action_sounds": {
+    "door_opening": true,
+    "door_closing": true,
+    "object_falling": true,
+    "object_breaking": true,
+    "impacts": true,
+    "whooshes": true,
+    "movement_transitions": true,
+    "vehicle_sounds": true
+  },
+  "cinematic_sounds": {
+    "rising_tension": true,
+    "dramatic_hits": true,
+    "transition_sounds": true,
+    "suspense_effects": true,
+    "emotional_effects": true,
+    "magical_effects": true
+  },
+  "synchronization": {
+    "synchronize_with_animation": true,
+    "synchronize_with_character_actions": true,
+    "synchronize_with_environment": true,
+    "synchronize_with_camera_events": true,
+    "frame_accurate_timing": true,
+    "support_audio_offset": true
+  },
+  "mixing": {
+    "automatic_volume_control": true,
+    "distance_based_volume": true,
+    "stereo_positioning": true,
+    "fade_in": true,
+    "fade_out": true,
+    "prevent_audio_clipping": true
+  },
+  "storage": {
+    "sfx_directory": "assets/sounds/sfx/",
+    "sfx_metadata_directory": "assets/sounds/metadata/",
+    "reuse_existing_sfx": true,
+    "save_sfx_assignments": true,
+    "preserve_original_audio": true
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "environment_system": {
+    "mode": "automatic_environment_generation",
+    "predefined_environments_required": false,
+    "automatic_environment_creation": true,
+    "original_world_design": true,
+    "story_guided_generation": true,
+    "reference_guided_generation": true,
+    "hand_painted_3d_style": true
+  },
+  "reference_inputs": {
+    "environment_reference_directory": "assets/environment_references/",
+    "texture_directory": "assets/textures/",
+    "video_reference_directory": "assets/video_references/",
+    "analyze_environment_images": true,
+    "analyze_visual_composition": true,
+    "analyze_video_structure": true,
+    "copy_exact_existing_environments": false
+  },
+  "environment_generation": {
+    "landscape_generation": true,
+    "mountain_generation": true,
+    "forest_generation": true,
+    "tree_generation": true,
+    "grass_generation": true,
+    "building_generation": true,
+    "road_generation": true,
+    "water_generation": true,
+    "sky_generation": true,
+    "cloud_generation": true,
+    "prop_generation": true,
+    "interior_generation": true,
+    "exterior_generation": true
+  },
+  "visual_style": {
+    "style": "original_hand_painted_3d",
+    "dimensional_environment": true,
+    "painted_surface_details": true,
+    "painted_color_gradients": true,
+    "painted_shadows": true,
+    "painted_highlights": true,
+    "stylized_surface_materials": true,
+    "environment_detail": "high",
+    "avoid_flat_2d_environment": true,
+    "avoid_photorealistic_appearance": true,
+    "avoid_plastic_cgi_appearance": true
+  },
+  "world_settings": {
+    "automatic_location_selection": true,
+    "support_multiple_locations": true,
+    "support_interior_locations": true,
+    "support_exterior_locations": true,
+    "support_day_and_night": true,
+    "support_seasons": true,
+    "support_weather": true,
+    "support_time_of_day": true
+  },
+  "atmosphere": {
+    "fog": true,
+    "mist": true,
+    "wind": true,
+    "rain": true,
+    "snow": true,
+    "dust": true,
+    "atmospheric_depth": true,
+    "environmental_animation": true
+  },
+  "consistency": {
+    "maintain_painted_visual_style": true,
+    "maintain_scene_continuity": true,
+    "support_environment_reuse": true,
+    "allow_environment_variations": true,
+    "characters_must_blend_with_environment": true
+  },
+  "storage": {
+    "environment_directory": "assets/environments/",
+    "save_generated_environment": true,
+    "save_environment_materials": true,
+    "save_environment_metadata": true,
+    "preserve_original_references": true
+  }
+}

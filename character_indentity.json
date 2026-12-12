@@ -1,0 +1,68 @@
+{
+  "identity_system": {
+    "mode": "automatic_identity_generation",
+    "predefined_identities": false,
+    "automatic_identity_creation": true,
+    "reference_guided_identity": true,
+    "identity_profile_generation": true,
+    "save_identity_profiles": true,
+    "preserve_generated_identity": true
+  },
+  "reference_analysis": {
+    "reference_directory": "assets/character_references/",
+    "analyze_face": true,
+    "analyze_eye_shape": true,
+    "analyze_iris_details": true,
+    "analyze_nose": true,
+    "analyze_jawline": true,
+    "analyze_eyebrows": true,
+    "analyze_hair": true,
+    "analyze_hair_color": true,
+    "analyze_skin_appearance": true,
+    "analyze_body_proportions": true,
+    "analyze_distinguishing_features": true
+  },
+  "identity_generation": {
+    "automatically_assign_character_id": true,
+    "automatically_generate_character_name": false,
+    "use_user_provided_names_when_available": true,
+    "create_unique_identity_profile": true,
+    "create_3d_character_from_identity": true,
+    "save_identity_metadata": true,
+    "save_reference_associations": true
+  },
+  "identity_locks": {
+    "lock_face_structure": true,
+    "lock_eye_identity": true,
+    "lock_nose_identity": true,
+    "lock_jawline_identity": true,
+    "lock_eyebrow_identity": true,
+    "lock_hair_identity": true,
+    "lock_hair_color": true,
+    "lock_body_proportions": true,
+    "lock_distinguishing_features": true
+  },
+  "changeable_properties": {
+    "costume": true,
+    "accessories": true,
+    "facial_expressions": true,
+    "eye_direction": true,
+    "body_pose": true,
+    "animation": true,
+    "lighting": true
+  },
+  "consistency": {
+    "maintain_identity_across_scenes": true,
+    "maintain_identity_across_videos": true,
+    "reuse_generated_character_assets": true,
+    "prevent_unintentional_identity_changes": true,
+    "allow_user_approved_identity_updates": true
+  },
+  "storage": {
+    "identity_directory": "assets/characters/identity/",
+    "identity_format": "JSON",
+    "reference_metadata": true,
+    "generation_metadata": true,
+    "identity_versioning": true
+  }
+}

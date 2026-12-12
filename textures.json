@@ -1,0 +1,64 @@
+{
+  "texture_system": {
+    "mode": "automatic_texture_management",
+    "automatic_texture_analysis": true,
+    "automatic_texture_generation": true,
+    "automatic_texture_application": true,
+    "predefined_textures_required": false,
+    "use_supplied_textures": true
+  },
+  "input": {
+    "texture_directory": "assets/textures/",
+    "character_reference_directory": "assets/character_references/",
+    "environment_reference_directory": "assets/environment_references/",
+    "scan_subdirectories": true,
+    "detect_image_formats": true,
+    "analyze_texture_colors": true,
+    "analyze_surface_details": true,
+    "analyze_texture_resolution": true,
+    "preserve_original_files": true
+  },
+  "texture_generation": {
+    "automatic_uv_mapping": true,
+    "automatic_texture_assignment": true,
+    "automatic_texture_creation": true,
+    "procedural_texture_generation": true,
+    "texture_painting": true,
+    "texture_blending": true,
+    "texture_variation": true,
+    "seamless_texture_support": true
+  },
+  "texture_types": {
+    "base_color": true,
+    "roughness": true,
+    "normal": true,
+    "bump": true,
+    "displacement": true,
+    "metallic": true,
+    "opacity": true,
+    "ambient_occlusion": true
+  },
+  "visual_style": {
+    "appearance": "hand_painted_3d",
+    "painted_brush_details": true,
+    "painted_color_gradients": true,
+    "dimensional_surface_shading": true,
+    "soft_color_variation": true,
+    "avoid_flat_2d_appearance": true,
+    "avoid_plastic_surface_appearance": true
+  },
+  "optimization": {
+    "automatic_resolution_selection": true,
+    "texture_compression": true,
+    "texture_memory_management": true,
+    "reuse_existing_textures": true,
+    "avoid_duplicate_textures": true
+  },
+  "storage": {
+    "generated_texture_directory": "assets/generated_textures/",
+    "texture_metadata": "assets/texture_metadata/",
+    "save_generated_textures": true,
+    "save_texture_settings": true,
+    "never_overwrite_originals": true
+  }
+}

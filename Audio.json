@@ -1,0 +1,71 @@
+{
+  "audio_system": {
+    "mode": "automatic_audio_management",
+    "automatic_audio_assignment": true,
+    "story_guided_audio": true,
+    "scene_guided_audio": true,
+    "support_external_audio_files": true,
+    "support_generated_audio": true
+  },
+  "dialogue": {
+    "enabled": true,
+    "support_multiple_speakers": true,
+    "automatic_dialogue_timing": true,
+    "dialogue_scene_synchronization": true,
+    "lip_sync_support": true,
+    "voice_consistency": true,
+    "support_subtitles": true
+  },
+  "voice_over": {
+    "enabled": true,
+    "support_narration": true,
+    "support_multiple_languages": true,
+    "support_emotional_delivery": true,
+    "editable_voice_settings": true
+  },
+  "background_music": {
+    "enabled": true,
+    "automatic_music_selection": true,
+    "story_mood_matching": true,
+    "scene_based_music": true,
+    "support_music_transitions": true,
+    "support_looping": true,
+    "support_fade_in": true,
+    "support_fade_out": true
+  },
+  "audio_mixing": {
+    "dialogue_volume_control": true,
+    "music_volume_control": true,
+    "sfx_volume_control": true,
+    "environment_volume_control": true,
+    "automatic_audio_ducking": true,
+    "noise_reduction": true,
+    "audio_normalization": true,
+    "stereo_output": true
+  },
+  "synchronization": {
+    "synchronize_audio_with_video": true,
+    "synchronize_audio_with_animation": true,
+    "synchronize_audio_with_scene": true,
+    "synchronize_audio_with_shot": true,
+    "prevent_audio_clipping": true,
+    "prevent_audio_truncation": true
+  },
+  "audio_formats": {
+    "input_formats": [
+      "WAV",
+      "MP3",
+      "OGG",
+      "FLAC"
+    ],
+    "output_format": "AAC",
+    "sample_rate": 48000,
+    "channels": 2
+  },
+  "storage": {
+    "audio_directory": "assets/sounds/",
+    "dialogue_directory": "assets/sounds/dialogue/",
+    "music_directory": "assets/sounds/music/",
+    "save_audio_metadata": true
+  }
+}

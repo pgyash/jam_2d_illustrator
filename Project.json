@@ -1,0 +1,64 @@
+{
+  "project": {
+    "name": "PAINTED_3D_STUDIO",
+    "version": "1.0.0",
+    "description": "Reusable painted 3D cinematic animation production system",
+    "engine": "BLENDER",
+    "python_api": "bpy",
+    "project_type": "standalone_video_production"
+  },
+  "visual_style": {
+    "character_style": "stylized_painted_3d",
+    "environment_style": "original_hand_painted_3d",
+    "render_appearance": "dimensional_painted_animation",
+    "avoid": [
+      "flat_2d_characters",
+      "plastic_cgi_appearance",
+      "ordinary_photorealism",
+      "unwanted_character_identity_changes"
+    ]
+  },
+  "video_settings": {
+    "resolution_x": 1920,
+    "resolution_y": 1080,
+    "resolution_percentage": 100,
+    "fps": 24,
+    "aspect_ratio": "16:9",
+    "file_format": "FFMPEG",
+    "video_codec": "H264",
+    "audio_codec": "AAC"
+  },
+  "render_settings": {
+    "engine": "BLENDER_EEVEE_NEXT",
+    "quality": "HIGH",
+    "transparent_background": false,
+    "motion_blur": true,
+    "ambient_occlusion": true,
+    "depth_of_field": true
+  },
+  "color_management": {
+    "view_transform": "AgX",
+    "look": "AgX - Medium High Contrast",
+    "exposure": 0.0,
+    "gamma": 1.0
+  },
+  "directories": {
+    "characters": "assets/characters/",
+    "character_references": "assets/character_references/",
+    "environment_references": "assets/environment_references/",
+    "textures": "assets/textures/",
+    "audio": "assets/sounds/",
+    "scenes": "projects/scenes/",
+    "renders": "output/renders/",
+    "final_videos": "output/final_videos/"
+  },
+  "production_rules": {
+    "standalone_stories": true,
+    "reuse_permanent_characters": true,
+    "preserve_character_identity": true,
+    "allow_costume_changes": true,
+    "allow_environment_changes": true,
+    "allow_expression_changes": true,
+    "allow_animation_changes": true
+  }
+}

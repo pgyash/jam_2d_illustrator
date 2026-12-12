@@ -1,0 +1,100 @@
+{
+  "character_system": {
+    "mode": "automatic_character_generation",
+    "generation_method": "reference_guided",
+    "predefined_characters": false,
+    "preexisting_character_models_required": false,
+    "automatic_character_creation": true,
+    "automatic_character_modeling": true,
+    "automatic_material_creation": true,
+    "automatic_texture_application": true,
+    "automatic_rigging": true,
+    "automatic_character_setup": true,
+    "cloud_assisted_generation": true
+  },
+  "reference_inputs": {
+    "character_reference_directory": "assets/character_references/",
+    "texture_directory": "assets/textures/",
+    "video_reference_directory": "assets/video_references/",
+    "use_supplied_images": true,
+    "analyze_character_appearance": true,
+    "analyze_facial_structure": true,
+    "analyze_hair_design": true,
+    "analyze_body_proportions": true,
+    "analyze_clothing": true,
+    "analyze_visual_style": true,
+    "use_video_references_for_character_design": false,
+    "use_video_references_for_video_structure": true
+  },
+  "character_generation": {
+    "generate_from_reference_images": true,
+    "generate_3d_mesh": true,
+    "generate_face": true,
+    "generate_eyes": true,
+    "generate_hair": true,
+    "generate_body": true,
+    "generate_clothing": true,
+    "generate_materials": true,
+    "generate_painted_textures": true,
+    "generate_rig": true,
+    "generate_facial_rig": true,
+    "generate_animation_controls": true,
+    "visual_style": {
+      "type": "stylized_painted_3d",
+      "dimensional_3d": true,
+      "hand_painted_appearance": true,
+      "detailed_facial_features": true,
+      "detailed_eyes": true,
+      "dimensional_hair": true,
+      "painted_skin_shading": true,
+      "cinematic_lighting_compatibility": true,
+      "avoid_flat_2d_appearance": true,
+      "avoid_plastic_cgi_appearance": true
+    }
+  },
+  "identity_management": {
+    "automatically_assign_character_id": true,
+    "create_character_identity_profile": true,
+    "save_generated_character": true,
+    "preserve_generated_identity": true,
+    "maintain_facial_consistency": true,
+    "maintain_hair_consistency": true,
+    "maintain_body_proportions": true,
+    "allow_costume_changes": true,
+    "allow_expression_changes": true,
+    "allow_pose_changes": true,
+    "allow_animation_changes": true,
+    "allow_new_characters": true
+  },
+  "generation_workflow": {
+    "step_1": "scan_reference_folders",
+    "step_2": "identify_character_references",
+    "step_3": "analyze_visual_character_features",
+    "step_4": "create_character_design_profile",
+    "step_5": "generate_3d_character",
+    "step_6": "apply_painted_materials_and_textures",
+    "step_7": "create_character_rig",
+    "step_8": "validate_character_appearance",
+    "step_9": "save_reusable_character_asset",
+    "step_10": "register_character_identity"
+  },
+  "asset_management": {
+    "generated_character_directory": "assets/characters/",
+    "generated_model_format": "BLEND",
+    "identity_profile_format": "JSON",
+    "save_source_files": true,
+    "save_generated_textures": true,
+    "save_rigged_models": true,
+    "preserve_original_references": true,
+    "overwrite_existing_characters": false
+  },
+  "quality_control": {
+    "check_reference_similarity": true,
+    "check_character_identity": true,
+    "check_mesh_integrity": true,
+    "check_materials": true,
+    "check_rigging": true,
+    "check_missing_assets": true,
+    "require_validation_before_final_save": true
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "scene_system": {
+    "mode": "automatic_scene_generation",
+    "predefined_scenes_required": false,
+    "automatic_scene_creation": true,
+    "story_based_scene_generation": true,
+    "standalone_video_structure": true,
+    "multiple_scenes_supported": true
+  },
+  "story_analysis": {
+    "analyze_story": true,
+    "identify_story_events": true,
+    "identify_scene_transitions": true,
+    "identify_character_appearances": true,
+    "identify_locations": true,
+    "identify_actions": true,
+    "identify_dialogue": true,
+    "identify_emotions": true
+  },
+  "scene_generation": {
+    "automatic_scene_breakdown": true,
+    "automatic_location_assignment": true,
+    "automatic_character_assignment": true,
+    "automatic_environment_generation": true,
+    "automatic_action_assignment": true,
+    "automatic_lighting_assignment": true,
+    "automatic_audio_assignment": true,
+    "automatic_vfx_assignment": true
+  },
+  "scene_structure": {
+    "scene_id_required": true,
+    "scene_name_required": true,
+    "scene_description_required": true,
+    "scene_location_required": true,
+    "scene_duration_editable": true,
+    "scene_characters_editable": true,
+    "scene_environment_editable": true,
+    "scene_actions_editable": true,
+    "scene_shots_required": true
+  },
+  "continuity": {
+    "maintain_character_identity": true,
+    "maintain_costume_continuity_when_required": true,
+    "maintain_environment_continuity": true,
+    "maintain_action_continuity": true,
+    "maintain_time_of_day_continuity": true,
+    "support_intentional_time_jumps": true
+  },
+  "scene_transitions": {
+    "automatic_transition_selection": true,
+    "support_cut": true,
+    "support_fade": true,
+    "support_dissolve": true,
+    "support_wipe": true,
+    "support_custom_transitions": true
+  },
+  "video_rules": {
+    "each_video_is_standalone": true,
+    "do_not_assume_previous_story_continues": true,
+    "reuse_permanent_characters_when_requested": true,
+    "allow_new_locations": true,
+    "allow_new_storylines": true,
+    "allow_new_characters": true
+  },
+  "storage": {
+    "scene_directory": "projects/scenes/",
+    "save_scene_configuration": true,
+    "save_scene_assets": true,
+    "save_scene_metadata": true
+  }
+}

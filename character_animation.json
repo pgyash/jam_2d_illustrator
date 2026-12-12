@@ -1,0 +1,68 @@
+{
+  "character_animation_system": {
+    "mode": "automatic_animation_generation",
+    "predefined_animations_required": false,
+    "automatic_animation_creation": true,
+    "story_guided_animation": true,
+    "action_guided_animation": true,
+    "reference_guided_animation": true,
+    "generate_3d_animation": true
+  },
+  "animation_generation": {
+    "body_animation": true,
+    "facial_animation": true,
+    "hand_animation": true,
+    "finger_animation": true,
+    "head_animation": true,
+    "eye_animation": true,
+    "walking": true,
+    "running": true,
+    "jumping": true,
+    "sitting": true,
+    "standing": true,
+    "turning": true,
+    "fighting": true,
+    "dancing": true,
+    "object_interaction": true,
+    "character_interaction": true
+  },
+  "motion_quality": {
+    "natural_movement": true,
+    "smooth_transitions": true,
+    "realistic_weight_distribution": true,
+    "natural_body_balance": true,
+    "motion_continuity": true,
+    "avoid_stiff_animation": true,
+    "avoid_unnecessary_motion": true
+  },
+  "animation_controls": {
+    "editable_keyframes": true,
+    "adjustable_animation_speed": true,
+    "adjustable_motion_intensity": true,
+    "adjustable_transition_duration": true,
+    "support_animation_blending": true,
+    "support_inverse_kinematics": true,
+    "support_motion_retargeting": true
+  },
+  "story_synchronization": {
+    "analyze_story_actions": true,
+    "analyze_character_dialogue": true,
+    "synchronize_actions_with_dialogue": true,
+    "synchronize_actions_with_camera": true,
+    "synchronize_actions_with_sound": true,
+    "support_multi_character_actions": true
+  },
+  "identity_protection": {
+    "preserve_character_identity": true,
+    "preserve_character_face": true,
+    "preserve_character_body_proportions": true,
+    "preserve_character_hair_identity": true
+  },
+  "generation_settings": {
+    "automatic_rig_detection": true,
+    "validate_animation_rig": true,
+    "save_animation_data": true,
+    "reuse_compatible_animations": true,
+    "allow_custom_animation_instructions": true
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "expression_system": {
+    "mode": "automatic_expression_generation",
+    "predefined_character_expressions_required": false,
+    "automatic_expression_creation": true,
+    "emotion_based_animation": true,
+    "facial_rig_required": true,
+    "support_blend_shapes": true
+  },
+  "facial_features": {
+    "eyebrow_animation": true,
+    "eye_animation": true,
+    "eyelid_animation": true,
+    "pupil_movement": true,
+    "mouth_animation": true,
+    "jaw_movement": true,
+    "cheek_movement": true,
+    "facial_muscle_deformation": true
+  },
+  "emotion_generation": {
+    "automatic_emotion_detection": true,
+    "story_based_emotions": true,
+    "dialogue_based_emotions": true,
+    "action_based_emotions": true,
+    "user_defined_emotions": true,
+    "support_emotion_transitions": true
+  },
+  "supported_emotions": [
+    "neutral",
+    "happy",
+    "very_happy",
+    "sad",
+    "angry",
+    "surprised",
+    "fearful",
+    "confused",
+    "determined",
+    "excited",
+    "disappointed",
+    "worried",
+    "laughing",
+    "crying",
+    "shocked"
+  ],
+  "eye_controls": {
+    "automatic_blinking": true,
+    "eye_tracking": true,
+    "look_at_target": true,
+    "eye_direction_control": true,
+    "pupil_size_variation": true,
+    "natural_eye_movement": true
+  },
+  "mouth_controls": {
+    "automatic_lip_sync": true,
+    "phoneme_based_animation": true,
+    "dialogue_synchronization": true,
+    "jaw_animation": true,
+    "mouth_shape_variation": true
+  },
+  "animation_quality": {
+    "smooth_expression_transitions": true,
+    "natural_facial_movement": true,
+    "avoid_stiff_expressions": true,
+    "avoid_exaggerated_unwanted_movement": true,
+    "preserve_character_face_identity": true,
+    "support_expression_blending": true
+  },
+  "generation_inputs": {
+    "dialogue": true,
+    "story_context": true,
+    "character_action": true,
+    "emotion_instructions": true,
+    "reference_images": true
+  },
+  "storage": {
+    "expression_directory": "assets/characters/expressions/",
+    "save_expression_profiles": true,
+    "save_animation_data": true,
+    "reuse_expression_animations": true
+  }
+}

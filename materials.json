@@ -1,0 +1,81 @@
+{
+  "material_system": {
+    "mode": "automatic_material_generation",
+    "predefined_materials_required": false,
+    "automatic_material_creation": true,
+    "reference_guided_materials": true,
+    "texture_guided_materials": true,
+    "procedural_material_generation": true,
+    "support_custom_materials": true
+  },
+  "reference_inputs": {
+    "texture_directory": "assets/textures/",
+    "character_reference_directory": "assets/character_references/",
+    "environment_reference_directory": "assets/environment_references/",
+    "analyze_supplied_textures": true,
+    "analyze_color_palette": true,
+    "analyze_surface_appearance": true,
+    "preserve_original_texture_files": true
+  },
+  "visual_style": {
+    "material_appearance": "hand_painted_3d",
+    "painted_surface_detail": true,
+    "dimensional_shading": true,
+    "soft_color_gradients": true,
+    "painted_highlights": true,
+    "painted_shadows": true,
+    "surface_color_variation": true,
+    "avoid_flat_materials": true,
+    "avoid_plastic_appearance": true,
+    "avoid_unwanted_photorealism": true
+  },
+  "material_generation": {
+    "skin_materials": true,
+    "eye_materials": true,
+    "hair_materials": true,
+    "cloth_materials": true,
+    "leather_materials": true,
+    "wood_materials": true,
+    "stone_materials": true,
+    "metal_materials": true,
+    "water_materials": true,
+    "vegetation_materials": true,
+    "building_materials": true,
+    "terrain_materials": true
+  },
+  "texture_system": {
+    "automatic_texture_assignment": true,
+    "automatic_uv_generation": true,
+    "support_image_textures": true,
+    "support_procedural_textures": true,
+    "support_normal_maps": true,
+    "support_roughness_maps": true,
+    "support_bump_maps": true,
+    "support_color_maps": true,
+    "support_texture_painting": true,
+    "texture_resolution": "high"
+  },
+  "shading": {
+    "support_shader_nodes": true,
+    "support_subsurface_scattering": true,
+    "support_roughness_control": true,
+    "support_specular_control": true,
+    "support_normal_detail": true,
+    "support_painted_lighting_response": true
+  },
+  "consistency": {
+    "maintain_character_material_identity": true,
+    "maintain_environment_visual_style": true,
+    "reuse_compatible_materials": true,
+    "allow_material_variations": true,
+    "support_scene_specific_materials": true
+  },
+  "storage": {
+    "material_directory": "assets/materials/",
+    "texture_directory": "assets/textures/",
+    "save_generated_materials": true,
+    "save_material_metadata": true,
+    "preserve_original_textures": true,
+    "prevent_unintentional_overwriting": true
+  }
+}

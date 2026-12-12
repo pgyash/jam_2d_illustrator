@@ -1,0 +1,75 @@
+{
+  "shot_system": {
+    "mode": "automatic_shot_generation",
+    "predefined_shots_required": false,
+    "automatic_shot_creation": true,
+    "story_guided_shot_selection": true,
+    "cinematic_composition": true,
+    "multiple_shots_per_scene": true
+  },
+  "shot_analysis": {
+    "analyze_scene_actions": true,
+    "analyze_dialogue": true,
+    "analyze_character_emotions": true,
+    "analyze_character_positions": true,
+    "analyze_scene_environment": true,
+    "select_appropriate_camera_angle": true
+  },
+  "shot_types": {
+    "extreme_wide_shot": true,
+    "wide_shot": true,
+    "full_body_shot": true,
+    "medium_shot": true,
+    "medium_close_up": true,
+    "close_up": true,
+    "extreme_close_up": true,
+    "over_the_shoulder": true,
+    "point_of_view": true,
+    "two_character_shot": true,
+    "group_shot": true,
+    "establishing_shot": true
+  },
+  "camera_movements": {
+    "static": true,
+    "pan": true,
+    "tilt": true,
+    "dolly": true,
+    "tracking": true,
+    "orbit": true,
+    "crane": true,
+    "zoom": true,
+    "handheld_style": true,
+    "follow_camera": true
+  },
+  "composition": {
+    "automatic_subject_framing": true,
+    "rule_of_thirds": true,
+    "cinematic_depth": true,
+    "foreground_composition": true,
+    "background_composition": true,
+    "subject_visibility": true,
+    "eye_line_consistency": true,
+    "support_depth_of_field": true
+  },
+  "shot_timing": {
+    "automatic_shot_duration": true,
+    "editable_shot_duration": true,
+    "dialogue_based_timing": true,
+    "action_based_timing": true,
+    "support_camera_transitions": true,
+    "avoid_unnecessary_cuts": true
+  },
+  "continuity": {
+    "maintain_screen_direction": true,
+    "maintain_character_position": true,
+    "maintain_action_continuity": true,
+    "maintain_dialogue_continuity": true,
+    "avoid_camera_axis_errors": true
+  },
+  "output": {
+    "generate_camera_per_shot": true,
+    "save_shot_metadata": true,
+    "save_camera_animation": true,
+    "validate_camera_framing": true
+  }
+}

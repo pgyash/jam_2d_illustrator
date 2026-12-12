@@ -1,0 +1,62 @@
+{
+  "costume_system": {
+    "mode": "automatic_costume_generation",
+    "predefined_costumes": false,
+    "automatic_costume_creation": true,
+    "reference_guided_costumes": true,
+    "story_guided_costumes": true,
+    "generate_3d_clothing": true,
+    "generate_clothing_materials": true,
+    "generate_clothing_textures": true
+  },
+  "reference_analysis": {
+    "reference_directory": "assets/character_references/",
+    "analyze_clothing_design": true,
+    "analyze_clothing_colors": true,
+    "analyze_fabric_appearance": true,
+    "analyze_patterns": true,
+    "analyze_accessories": true,
+    "analyze_footwear": true
+  },
+  "costume_generation": {
+    "automatic_top_generation": true,
+    "automatic_bottom_generation": true,
+    "automatic_footwear_generation": true,
+    "automatic_accessory_generation": true,
+    "automatic_fabric_material_generation": true,
+    "automatic_color_selection": true,
+    "support_layered_clothing": true,
+    "support_custom_costumes": true,
+    "support_multiple_outfits": true
+  },
+  "story_adaptation": {
+    "adapt_clothing_to_story": true,
+    "adapt_clothing_to_environment": true,
+    "adapt_clothing_to_weather": true,
+    "adapt_clothing_to_time_period": true,
+    "adapt_clothing_to_character_role": true,
+    "allow_user_costume_instructions": true
+  },
+  "identity_protection": {
+    "preserve_face": true,
+    "preserve_eyes": true,
+    "preserve_hair_identity": true,
+    "preserve_body_proportions": true,
+    "preserve_distinguishing_features": true
+  },
+  "animation_support": {
+    "cloth_deformation": true,
+    "cloth_physics": true,
+    "natural_fabric_movement": true,
+    "collision_detection": true,
+    "support_character_movement": true
+  },
+  "storage": {
+    "costume_directory": "assets/characters/costumes/",
+    "save_generated_costumes": true,
+    "save_material_settings": true,
+    "save_costume_metadata": true,
+    "reuse_previous_costumes": true,
+    "overwrite_existing_costumes": false
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "video_export_system": {
+    "mode": "automatic_video_assembly",
+    "automatic_video_assembly": true,
+    "automatic_audio_integration": true,
+    "automatic_scene_assembly": true,
+    "automatic_shot_assembly": true,
+    "support_final_video_validation": true
+  },
+  "input": {
+    "render_directory": "output/frames/",
+    "audio_directory": "output/audio/",
+    "temporary_directory": "output/temp/",
+    "read_render_metadata": true,
+    "validate_frame_sequence": true,
+    "validate_audio_files": true
+  },
+  "video_settings": {
+    "container": "MP4",
+    "video_codec": "H264",
+    "audio_codec": "AAC",
+    "resolution_x": 1920,
+    "resolution_y": 1080,
+    "fps": 24,
+    "aspect_ratio": "16:9",
+    "pixel_format": "yuv420p"
+  },
+  "quality": {
+    "video_quality": "high",
+    "video_bitrate": "12M",
+    "audio_bitrate": "320k",
+    "preserve_frame_rate": true,
+    "preserve_audio_quality": true
+  },
+  "assembly": {
+    "maintain_scene_order": true,
+    "maintain_shot_order": true,
+    "apply_scene_transitions": true,
+    "synchronize_audio": true,
+    "synchronize_music": true,
+    "synchronize_sfx": true,
+    "prevent_black_frame_gaps": true,
+    "prevent_audio_gaps": true
+  },
+  "subtitles": {
+    "enabled": false,
+    "support_external_subtitles": true,
+    "subtitle_format": "SRT",
+    "subtitle_directory": "assets/subtitles/"
+  },
+  "validation": {
+    "check_video_duration": true,
+    "check_resolution": true,
+    "check_frame_rate": true,
+    "check_audio_sync": true,
+    "check_audio_clipping": true,
+    "check_video_integrity": true,
+    "check_missing_frames": true
+  },
+  "output": {
+    "output_directory": "output/final_videos/",
+    "filename_pattern": "{project_name}_{version}",
+    "file_extension": ".mp4",
+    "preserve_intermediate_files": true,
+    "save_export_metadata": true
+  },
+  "export_rules": {
+    "never_overwrite_existing_final_video": true,
+    "require_successful_render": true,
+    "require_validation_before_export": true,
+    "report_export_errors": true
+  }
+}
