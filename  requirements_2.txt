@@ -1,0 +1,6 @@
+Core configuration validation
+jsonschema>=4.23,<5
+Image and texture processing
+Pillow>=10.0,<13.0
+Numerical operations for image and animation utilities
+numpy>=1.26,<3.0

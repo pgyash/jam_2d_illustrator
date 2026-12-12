@@ -1,0 +1,461 @@
+UNIVERSAL PAINTED-WORLD STUDIO
+BLENDER PYTHON + JSON + PYTHON LIBRARIES
+COMPLETE TECHNICAL REQUIREMENTS
+Version: 1.1
+
+GOAL
+Create a real 3D animated video in Blender using Blender Python (bpy). The entire
+environment must have one detailed, colorful, hand-painted visual treatment.
+Every visible object and detail must belong to that painted world: large scenery,
+small props, tiny details, surfaces, lights, shadows, reflections, and atmosphere.
+The user will provide character reference images. The system must use those images
+to guide character construction and preserve character identity.
+
+============================================================
+A. REQUIRED SOFTWARE
+============================================================
+
+1. Blender (current stable release)
+   - Provides bpy, mathutils, bmesh, and Blender's bundled Python environment.
+   - bpy is not installed using ordinary pip.
+   - Run the production scripts inside Blender, for example:
+       blender --background --python main.py
+
+2. FFmpeg (optional but recommended)
+   - Assemble rendered frames into MP4.
+   - Add audio tracks, mix sound, and encode the final video.
+
+3. Python
+   - Use the Python version bundled with the selected Blender release for scripts
+     that import bpy.
+   - Do not assume the system Python can import bpy.
+
+4. Optional editor/version control
+   - VS Code or another code editor.
+   - Git for source version history.
+
+============================================================
+B. PYTHON LIBRARIES
+============================================================
+
+REQUIRED / BUILT INTO BLENDER OR PYTHON:
+- bpy: Blender scene, object, material, camera, light, animation and render API.
+- mathutils: vectors, matrices, quaternions and transformations (Blender module).
+- bmesh: mesh construction and editing (Blender module).
+- json: read/write project configuration files (Python standard library).
+- pathlib: safe path and folder handling (standard library).
+- os: operating-system path and environment operations (standard library).
+- sys: Python environment and module path inspection (standard library).
+- math: mathematical operations (standard library).
+- random: controlled procedural variation (standard library).
+- argparse: command-line arguments (standard library).
+- logging: production logs and error reporting (standard library).
+- shutil: file copying and directory operations (standard library).
+- subprocess: calling FFmpeg or external tools (standard library).
+- time / datetime: timestamps and render timing (standard library).
+
+OPTIONAL PACKAGES — INSTALL ONLY IF THE FINAL CODE USES THEM:
+- numpy: numerical arrays and procedural calculations.
+- Pillow (PIL): image loading, resizing, texture preparation and image inspection.
+- OpenCV (opencv-python): image/frame analysis or image processing.
+- imageio: image-sequence reading/writing.
+- imageio-ffmpeg: FFmpeg helper for imageio workflows.
+- PyYAML: only if YAML configuration is also desired; JSON alone needs no package.
+
+IMPORTANT:
+- Do not put bpy, mathutils, or bmesh in a normal pip requirements.txt.
+  They are supplied by Blender.
+- Python's json module is built in; do not install a package named json.
+- FFmpeg is an external executable, not a Python library.
+- Keep requirements.txt limited to external packages actually imported by the project.
+- A minimal project may need no external pip packages at all.
+
+EXAMPLE requirements.txt (only if all listed packages are used):
+    numpy
+    Pillow
+    opencv-python
+    imageio
+    imageio-ffmpeg
+
+============================================================
+C. JSON FILES TO USE
+============================================================
+
+JSON stores editable project data separately from the Blender Python code. It allows
+the user to change scene settings, shot timing, character-reference paths, palettes,
+materials, and render settings without rewriting the main code.
+
+RECOMMENDED JSON FILES:
+
+1. config/project.json
+   Stores project name, Blender version target, output folders, resolution,
+   frame rate, render engine, color management, and global style settings.
+
+2. config/scenes.json
+   Stores scene order, scene names, locations, time of day, weather, duration,
+   environment description, and transitions.
+
+3. config/shots.json
+   Stores each shot's scene, start/end frames, camera type, camera movement,
+   subject, action, framing, lighting mood, and transition.
+
+4. config/characters.json
+   Stores character IDs and the paths to user-supplied reference images.
+   Also stores approved design notes such as silhouette, proportions, palette,
+   costume, accessories, markings, and continuity constraints.
+   Do not invent character-specific values before the user supplies references.
+
+5. config/materials.json
+   Stores painted material presets: palette, base colors, roughness, brush scale,
+   texture strength, surface category, and allowed variations.
+
+6. config/environment.json
+   Stores environment layout and asset definitions: terrain, architecture, foliage,
+   props, water, sky, foreground/midground/background layers, and object transforms.
+
+7. config/lighting.json
+   Stores light types, positions, colors, strengths, shadow settings, world lighting,
+   atmosphere, and per-shot lighting changes.
+
+8. config/render.json
+   Stores resolution, percentage scale, frame rate, frame range, output format,
+   image format, render engine, samples, output path, and video encoding preferences.
+
+9. config/audio.json (optional)
+   Stores voice, dialogue, ambience, Foley, music, sound-effect file paths,
+   start times, gain, fades, and mix settings. Use only when audio is requested.
+
+10. config/assets_manifest.json
+    Stores asset IDs, file paths, asset types, license/source notes where applicable,
+    material assignment status, and missing-file checks.
+
+11. config/validation.json
+    Stores quality-control rules and approved exceptions, including checks for
+    missing materials, unpainted visible objects, missing references, and output files.
+
+JSON EXAMPLE — config/project.json:
+{
+  "project_name": "Painted_World_Film",
+  "blender_version": "Set to the installed Blender version",
+  "visual_style": {
+    "world_type": "dimensional_3d",
+    "environment_finish": "detailed_hand_painted",
+    "palette": "project_defined",
+    "allow_photorealism": false,
+    "paint_all_visible_elements": true
+  },
+  "output": {
+    "project_dir": "project",
+    "render_dir": "output/frames",
+    "video_dir": "output/video",
+    "blend_file": "output/Painted_World_Film.blend"
+  },
+  "render": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "frame_start": 1,
+    "frame_end": 240
+  }
+}
+
+JSON EXAMPLE — config/characters.json:
+{
+  "characters": [
+    {
+      "id": "character_001",
+      "display_name": "User supplied character",
+      "reference_images": [
+        "assets/characters/character_001/front.png",
+        "assets/characters/character_001/side.png",
+        "assets/characters/character_001/three_quarter.png"
+      ],
+      "design_status": "awaiting_user_references",
+      "continuity": {
+        "preserve_silhouette": true,
+        "preserve_palette": true,
+        "preserve_costume": true,
+        "preserve_accessories": true
+      }
+    }
+  ]
+}
+
+JSON EXAMPLE — config/shots.json:
+{
+  "shots": [
+    {
+      "id": "shot_001",
+      "scene_id": "scene_001",
+      "frame_start": 1,
+      "frame_end": 120,
+      "subject_id": "character_001",
+      "shot_size": "wide",
+      "camera_move": "slow_dolly_in",
+      "action_description": "Fill in from the approved story brief",
+      "lighting_preset": "painted_daylight",
+      "transition_out": "cut"
+    }
+  ]
+}
+
+JSON EXAMPLE — config/materials.json:
+{
+  "materials": [
+    {
+      "id": "painted_stone",
+      "surface_category": "stone",
+      "base_color": [0.35, 0.28, 0.22, 1.0],
+      "roughness": 0.82,
+      "paint_texture": {
+        "enabled": true,
+        "broad_color_variation": 0.18,
+        "brush_detail_strength": 0.35,
+        "fine_detail_strength": 0.12
+      },
+      "photorealistic_finish": false
+    }
+  ]
+}
+
+JSON RULES:
+- JSON is data, not executable Python code.
+- Use double quotes around JSON keys and string values.
+- Do not put comments or trailing commas in strict JSON.
+- Validate JSON before starting a render.
+- Keep paths relative to the project root where practical.
+- Use stable IDs to connect shots, scenes, characters, materials and assets.
+- Never store passwords, private tokens or secrets in project JSON.
+
+============================================================
+D. BLENDER PYTHON CODE MODULES
+============================================================
+
+Recommended modular source layout:
+
+project_root/
+  main.py
+  requirements.txt
+  README.txt
+  config/
+    project.json
+    scenes.json
+    shots.json
+    characters.json
+    materials.json
+    environment.json
+    lighting.json
+    render.json
+    assets_manifest.json
+    validation.json
+    audio.json
+  src/
+    __init__.py
+    config_loader.py
+    project_setup.py
+    scene_builder.py
+    environment_builder.py
+    geometry_factory.py
+    asset_manager.py
+    character_reference_loader.py
+    character_builder.py
+    character_continuity.py
+    painted_materials.py
+    texture_generator.py
+    prop_builder.py
+    animation_system.py
+    camera_system.py
+    lighting_system.py
+    atmosphere_effects.py
+    compositor_setup.py
+    render_manager.py
+    video_assembler.py
+    quality_control.py
+    logging_setup.py
+  assets/
+    characters/
+    environments/
+    textures/
+    models/
+    props/
+    audio/
+  output/
+    frames/
+    video/
+    reports/
+
+WHAT EACH PYTHON FILE DOES:
+
+main.py
+- Entry point.
+- Parse command-line options.
+- Load JSON configuration.
+- Run validation, build scenes, animate, render and optionally assemble video.
+
+config_loader.py
+- Read JSON using json.
+- Check required keys and data types.
+- Resolve project-relative paths.
+- Report missing or invalid settings.
+
+project_setup.py
+- Set project folders, units, frame rate, render engine and color management.
+- Save the .blend file to the configured output path.
+
+scene_builder.py
+- Create scenes and collections.
+- Organize foreground, middle ground, background and shot-specific elements.
+
+environment_builder.py
+- Build the 3D world, terrain, architecture, sky, foliage, water and set dressing.
+- Ensure generated objects receive approved painted materials.
+
+geometry_factory.py
+- Reusable mesh and object creation functions.
+- Create geometry with sensible scale, transforms and names.
+
+asset_manager.py
+- Load external models, images, textures and other approved assets.
+- Check missing files and organize linked or packed resources.
+
+character_reference_loader.py
+- Load user-supplied reference images.
+- Organize front, side and three-quarter references.
+- Make reference images available to the character workflow.
+
+character_builder.py
+- Build or integrate the character using the supplied references.
+- This module must not invent a final design before references are available.
+- Character modeling/rigging may require additional assets or manual work.
+
+character_continuity.py
+- Check approved character proportions, palette, costume and accessories across shots.
+- Provide warnings for deviations; do not silently redesign the character.
+
+painted_materials.py
+- Create reusable painted shaders/materials for all environment and prop categories.
+- Support painted color variation, brush-like surface detail and controlled roughness.
+
+texture_generator.py
+- Generate or prepare texture images when needed.
+- Use procedural textures or supplied painted texture assets.
+
+prop_builder.py
+- Create and dress small and large props.
+- Apply suitable painted materials to every visible prop.
+
+animation_system.py
+- Create keyframes, actions, constraints and procedural movement.
+- Support character, prop, environment and effect animation.
+
+camera_system.py
+- Create cameras and shot framing.
+- Animate tracking, dolly, pan, tilt, crane, orbit and push-in moves.
+
+lighting_system.py
+- Set world illumination and art-directed lights.
+- Maintain painted shadows, highlights and reflections.
+
+atmosphere_effects.py
+- Add controlled fog, clouds, particles, wind, water motion and other effects.
+
+compositor_setup.py
+- Set up final image processing while preserving the painted style.
+
+render_manager.py
+- Configure frame ranges and render settings.
+- Render image sequences and record render status.
+
+video_assembler.py
+- Optional FFmpeg call to assemble frames into MP4.
+- Add audio only when requested.
+
+quality_control.py
+- Check missing materials, unapproved default materials, broken asset paths,
+  missing references, output dimensions, frame range and render outputs.
+- Generate a validation report.
+
+logging_setup.py
+- Record warnings, errors, software versions and render progress.
+
+============================================================
+E. PAINTED-WORLD RULES FOR THE CODE
+============================================================
+
+1. Every visible environment object must use an approved painted material.
+2. No default grey object may remain in the final render unless intentionally hidden
+   or explicitly approved as a technical object not visible to the camera.
+3. Tiny props and close-up details must receive the same art-direction attention
+   as large buildings and landscapes.
+4. The sky, clouds, terrain, foliage, water, architecture, furniture and props
+   must all belong to one coherent painted world.
+5. Shadows, reflections, highlights and lighting must be art-directed to match
+   the painted surfaces.
+6. The scene must remain genuinely 3D, with depth, perspective and camera parallax.
+7. Avoid photorealistic skin, plastic materials, generic glossy CGI and flat backdrops.
+8. Character visual design comes from the user's supplied reference images.
+9. Maintain consistent materials, lighting direction, scale and character design
+   across connected shots.
+10. Create an audit that checks all camera-visible objects for missing or unapproved
+    materials. A material assignment alone does not prove the material looks painted;
+    representative rendered frames must also be visually inspected.
+
+============================================================
+F. RENDER AND VIDEO REQUIREMENTS
+============================================================
+
+- Support 1920x1080 Full HD and 3840x2160 4K.
+- Support 24, 25 or 30 frames per second, configurable in JSON.
+- Render to an image sequence first for recovery and quality checking.
+- Assemble MP4 with FFmpeg when requested and available.
+- Save the .blend file and source code.
+- Verify frame count, dimensions, frame rate, duration and output file existence.
+- Inspect frames from the beginning, middle and end before declaring the video complete.
+- Do not claim a video was rendered unless it was actually rendered and checked.
+
+============================================================
+G. EXECUTION ORDER
+============================================================
+
+1. Install Blender and optional FFmpeg.
+2. Create the project folder structure.
+3. Put the user's character reference images in assets/characters/.
+4. Edit the JSON configuration files.
+5. Run JSON and asset-path validation.
+6. Launch Blender with main.py.
+7. Build environment geometry and painted materials.
+8. Integrate characters from the supplied references.
+9. Build cameras, lighting, animation and effects.
+10. Save the .blend project.
+11. Render an image-sequence preview.
+12. Inspect and correct visual issues.
+13. Render the final image sequence.
+14. Assemble MP4 with FFmpeg if requested.
+15. Run final output validation.
+
+Example command:
+    blender --background --python main.py
+
+A preview command may be added by the implementation, for example:
+    blender --background --python main.py -- --preview
+
+The exact command-line options must match the final main.py implementation.
+
+============================================================
+H. IMPORTANT TECHNICAL CLARIFICATIONS
+============================================================
+
+- JSON files configure the project; Python files implement the production logic.
+- bpy is Blender's Python API and must run inside Blender.
+- json is part of Python's standard library.
+- FFmpeg is a separate application.
+- numpy, Pillow and OpenCV are optional, not automatically required.
+- A character reference image is visual guidance; it does not automatically create
+  a fully rigged 3D character. Modeling, topology, UVs, materials and rigging still
+  need an implementation workflow or supplied character assets.
+- A fully painted look requires more than assigning one shader to every object.
+  Materials, textures, lighting, composition and rendered-frame inspection all matter.
+- Use the simplest pipeline that meets the requested quality, and document any
+  feature that cannot be completed in the available Blender/runtime setup.
+
+END OF SPECIFICATION

@@ -1,0 +1,50 @@
+PAINTED_3D_STUDIO/
+│
+├── SKILL.md
+├── main.py
+├── requirements.txt
+├── README.md
+├── INSTALLATION.md
+├── TROUBLESHOOTING.md
+├── LICENSE.txt
+├── .gitignore
+│
+├── config/
+│ ├── project.json
+│ ├── character.json
+│ ├── character_identity.json
+│ ├── character_costume.json
+│ ├── character_expression.json
+│ ├── character_animation.json
+│ ├── environment.json
+│ ├── scenes.json
+│ ├── shots.json
+│ ├── materials.json
+│ ├── textures.json
+│ ├── duration.json
+│ ├── lighting.json
+│ ├── camera.json
+│ ├── audio.json
+│ ├── sfx.json
+│ ├── vfx.json
+│ ├── render.json
+│ ├── video_export.json
+│ ├── assets_manifest.json
+│ ├── validation.json
+│ └── sequence.json
+│
+├── core/
+├── characters/
+├── materials/
+├── environments/
+├── animation/
+├── camera/
+├── lighting/
+├── audio/
+├── sfx/
+├── vfx/
+├── rendering/
+├── production/
+│
+├── assets/
+└── output/
